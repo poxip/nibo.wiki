@@ -10,7 +10,7 @@ exports.meta = {
 };
 ```
 # Handling events
-We want to welcome users, who joined to the channel, so we have to handle **onUserJoin** event:
+We want to welcome users, who have joined to the channel, so we have to handle **onUserJoin** event:
 ``` js
 exports.onUserJoin = function (bot, channel, user) {
     var message = util.format('Welcome %s to the channel %s!', user.nick, channel);
