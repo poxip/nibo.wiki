@@ -43,7 +43,7 @@ Just edit the [config file](https://github.com/MrPoxipol/nibo/wiki/Config-option
 Save file and launch bot:
 ``` $ node nibo.js --config=config-file ```
 
-When somebody join, you will see: 
+When somebody joins, you will see: 
 ``` irc
 * MrPoxipol joined to the channel #foo
 <nibo> Welcome MrPoxipol to the channel #foo!
