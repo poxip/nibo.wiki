@@ -4,5 +4,5 @@ Welcome to the Nibo wiki!
 * [Config options](https://github.com/MrPoxipol/nibo/wiki/Config-options)
 
 ## Creating plugins
-* Basics **(wip)**
+* [Creating plugins](https://github.com/MrPoxipol/nibo/wiki/Creating-plugins)
 * Events documentation **(wip)**
