@@ -36,7 +36,7 @@ user = {
 Check [node-irc API documentation](https://node-irc.readthedocs.org/en/latest/API.html#client) for more _Client_ methods.
 
 # Test your plugins
-Just edit [config file](https://github.com/MrPoxipol/nibo/wiki/Config-options) and add _yourplugin_ name to the **plugins** array, e.g:
+Just edit the [config file](https://github.com/MrPoxipol/nibo/wiki/Config-options) and add _yourplugin_ name to the **plugins** array, e.g:
 ``` js
 "plugins": ["aplugin", "yournewplugin"]
 ```
