@@ -40,7 +40,8 @@ Just edit the [config file](https://github.com/MrPoxipol/nibo/wiki/Config-option
 ``` js
 "plugins": ["aplugin", "yournewplugin"]
 ```
-Save file and launch bot. If someone will join, you will see:
+Save file and launch bot.
+When somebody join, you will see: 
 ``` irc
 * MrPoxipol joined to the channel #foo
 <nibo> Welcome MrPoxipol to the channel #foo!
