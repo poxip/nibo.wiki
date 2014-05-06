@@ -1,4 +1,4 @@
-# Nibo - Node IRC Bot Wiki
+# Nibo - Node IRC Bot
 Welcome to the Nibo wiki!
 ## Documentation
 * [Config options](https://github.com/MrPoxipol/nibo/wiki/Config-options)
