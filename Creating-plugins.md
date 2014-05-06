@@ -1,8 +1,8 @@
 # Introduction
-Briefly, Plugins are **NodeJS modules**, which can access most of bot's IRC events such as: *saying something to the channel, joining, and so on.* While building your plugin, you can use whole strength of NodeJS (additional modules, and what you want). If you are looking for events documentation, check _[no link yet, but [logger plugin](https://github.com/MrPoxipol/nibo/blob/master/plugins/logger.js) uses most of events]_.
+Briefly, Plugins are **NodeJS modules**, which can access most of bot's IRC events such as: *saying something to the channel, joining, and so on.* While building your plugin, you can use all abilities of NodeJS (additional modules, and what you want). If you are looking for events documentation, check _[no link yet, but [logger plugin](https://github.com/MrPoxipol/nibo/blob/master/plugins/logger.js) uses most of events]_.
 
 # Setting up
-Just create _yourpluginname.js_ file in plugins directory and add some mandatory settings (**exports** is highly required! If you forget about it, the variable/function cannot be visible for bot core):
+Just create _yourpluginname.js_ file in plugins directory and add some mandatory settings (**exports** keyword is highly required! If you forget about it, the variable/function won't be visible for bot core):
 ``` js
 exports.meta = {
 	name: 'myplugin',
@@ -10,14 +10,14 @@ exports.meta = {
 };
 ```
 # Handling events
-We want to welcome users, who have joined to the channel, so we have to handle **onUserJoin** event:
+To welcome users, who have joined to the channel, you have to handle **onUserJoin** event:
 ``` js
 exports.onUserJoin = function (bot, channel, user) {
     var message = util.format('Welcome %s to the channel %s!', user.nick, channel);
     bot.say(channel, message);
 }
 ```
-We have used **util** library, so we must to add (recomended on the top of the file):
+You also need to include util library (preferably at the beggining of file):
 ```js
 var util = require('util');
 ```
@@ -40,7 +40,7 @@ Just edit the [config file](https://github.com/MrPoxipol/nibo/wiki/Config-option
 ``` js
 "plugins": ["aplugin", "yournewplugin"]
 ```
-Save file and launch Nibo. If someone will join, you will see:
+Save file and launch bot. If someone will join, you will see:
 ``` irc
 * MrPoxipol joined to the channel #foo
 <nibo> Welcome MrPoxipol to the channel #foo!
