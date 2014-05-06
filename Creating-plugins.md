@@ -1,7 +1,7 @@
 # Introduction
 Briefly, Plugins are **NodeJS modules**, which can access most of bot's IRC events such as: *saying something to the channel, joining, and so on.* While building your plugin, you can use all abilities of NodeJS (additional modules, and what you want). If you are looking for events documentation, check _[no link yet, but [logger plugin](https://github.com/MrPoxipol/nibo/blob/master/plugins/logger.js) uses most of events]_.
 
-## Setting up
+# Setting up
 Just create _yourpluginname.js_ file in plugins directory and add some mandatory settings (**exports** keyword is highly required! If you forget about it, the variable/function won't be visible for bot core):
 ``` js
 exports.meta = {
@@ -9,7 +9,7 @@ exports.meta = {
 	description: 'Welcomes users, who joined to the channel'
 };
 ```
-## Handling events
+# Handling events
 To welcome users, who have joined to the channel, you have to handle **onUserJoin** event:
 ``` js
 exports.onUserJoin = function (bot, channel, user) {
@@ -35,7 +35,7 @@ user = {
 ```
 Check [node-irc API documentation](https://node-irc.readthedocs.org/en/latest/API.html#client) for more _Client_ methods.
 
-## Test your plugins
+# Test your plugin
 Just edit the [config file](https://github.com/MrPoxipol/nibo/wiki/Config-options) and add _yourplugin_ name to the **plugins** array, e.g:
 ``` js
 "plugins": ["aplugin", "yournewplugin"]
