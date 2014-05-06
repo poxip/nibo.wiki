@@ -1,5 +1,5 @@
 # Introduction
-Briefly, Plugins are **NodeJS modules**, which can access most of bot's IRC events such as *saying something to the channel, joining, etc.* While building your plugin, you can use whole strength of NodeJS (additional modules, and what you want). If you are looking for events documentation, check _[no link yet, but [logger plugin](https://github.com/MrPoxipol/nibo/blob/master/plugins/logger.js) uses most of events]_.
+Briefly, Plugins are **NodeJS modules**, which can access most of bot's IRC events such as: *saying something to the channel, joining, and so on.* While building your plugin, you can use whole strength of NodeJS (additional modules, and what you want). If you are looking for events documentation, check _[no link yet, but [logger plugin](https://github.com/MrPoxipol/nibo/blob/master/plugins/logger.js) uses most of events]_.
 
 # Setting up
 Just create _yourpluginname.js_ file in plugins directory and add some mandatory settings (**exports** is highly required! If you forget about it, the variable/function cannot be visible for bot core):
