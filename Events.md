@@ -4,7 +4,7 @@ Events can be simple handled by plugin using pattern:
 exports.eventName = function(eventArgs) {}; 
 ``` 
 
-# List of supported events
+# Events documentation
 * [onPluginInit](#onPluginInit)
 * [onBotJoin](#onBotJoin)
 * [onTopic](#onTopic)
