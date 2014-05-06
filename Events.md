@@ -3,7 +3,6 @@ Events can be simple handled by plugin using pattern:
 ``` js
 exports.eventName = function(eventArgs) {}; 
 ``` 
-
 # Events documentation
 * [onPluginInit](#onPluginInit)
 * [onBotJoin](#onBotJoin)
