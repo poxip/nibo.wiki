@@ -10,14 +10,14 @@ exports.meta = {
 };
 ```
 # Handling events
-We want to welcomes users, who joined to the channel, so we have to handle **onUserJoin** event:
+We want to welcome users, who joined to the channel, so we have to handle **onUserJoin** event:
 ``` js
 exports.onUserJoin = function (bot, channel, user) {
     var message = util.format('Welcome %s to the channel %s!', user.nick, channel);
     bot.say(channel, message);
 }
 ```
-We have used **util** library, so we must to add this (recomended on the top of the file)
+We have used **util** library, so we must to add (recomended on the top of the file):
 ```js
 var util = require('util');
 ```
@@ -25,7 +25,6 @@ var util = require('util');
 * **bot** - the main bot (node-irc Client class)
 * **channel** - channel on which the event occurred
 * **user** - user info  array:
-User example:
 ``` js
 user = {
 	nick: 'user-nick',
