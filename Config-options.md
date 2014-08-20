@@ -12,9 +12,9 @@ Example of config: [https://github.com/MrPoxipol/nibo/blob/master/config.json](h
 * channels: _string array_, default: `[]`
 * commandPrefix: _string_, default: `'.'`
 * joinOnInvite: _boolean_, default: `true // bot should join to the channel on /invite ?`
-* tickTime: _number_, default: `1000 // plugins update() method interval i ms`
+* tickTime: _number_, default: `1000 // plugins update() method interval in ms`
 * pluginsDir: _string_, default: `./plugins // path to the plugins directory`
-* plugins: _strings array_, default: `[] // names of plugins to load`
+* plugins: _strings array_, default: `[] // plugins to load`
 
 ## Sample configuration
 ``` json
