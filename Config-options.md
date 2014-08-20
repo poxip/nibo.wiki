@@ -9,7 +9,7 @@ Example of config: [https://github.com/MrPoxipol/nibo/blob/master/config.json](h
   * nick: _string_, default: `'nodejs-bot'`
   * userName: _string_, default: `'node'`
   * realName: _string_, default: `'Nibo JS Bot http://git.io/y5fYXQ'`
-* channels: _strings array_, default: `[]`
+* channels: _string array_, default: `[]`
 * commandPrefix: _string_, default: `'.'`
 * joinOnInvite: _boolean_, default: `true // bot should join to the channel on _/invite_?`
 * tickTime: _number_, default: `1000 // plugins update() method interval i ms`
