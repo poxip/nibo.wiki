@@ -11,7 +11,7 @@ Example of config: [https://github.com/MrPoxipol/nibo/blob/master/config.json](h
   * realName: _string_, default: `'Nibo JS Bot http://git.io/y5fYXQ'`
 * channels: _string array_, default: `[]`
 * commandPrefix: _string_, default: `'.'`
-* joinOnInvite: _boolean_, default: `true // bot should join to the channel on _/invite_?`
+* joinOnInvite: _boolean_, default: `true // bot should join to the channel on /invite ?`
 * tickTime: _number_, default: `1000 // plugins update() method interval i ms`
 * pluginsDir: _string_, default: `./plugins // path to the plugins directory`
 * plugins: _strings array_, default: `[] // names of plugins to load`
