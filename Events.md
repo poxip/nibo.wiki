@@ -1,5 +1,5 @@
-# How to handle event
-Events can be simple handled by plugin using pattern:
+# How to handle events
+Events can be simple handled by using a pattern:
 ``` js
 exports.eventName = function(eventArgs) {}; 
 ``` 
