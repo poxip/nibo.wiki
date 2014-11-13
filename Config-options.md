@@ -1,6 +1,6 @@
 If you don't know how to use JSON, check [this simple tutorial](http://www.w3schools.com/json/).
 
-Example of config: [https://github.com/MrPoxipol/nibo/blob/master/config.json](https://github.com/MrPoxipol/nibo/blob/master/config.json)
+Sample Nibo's config: [https://github.com/MrPoxipol/nibo/blob/master/config.json](https://github.com/MrPoxipol/nibo/blob/master/config.json)
 # Available options
 * **server:**
   * host: _string_, default: `'irc.freenode.net'`
