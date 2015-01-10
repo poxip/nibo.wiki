@@ -1,4 +1,4 @@
-If you don't know what's how to use JSON, check [this simple tutorial](http://www.w3schools.com/json/).
+If you don't know what is and how to use JSON, check [this simple tutorial](http://www.w3schools.com/json/).
 
 An example of correct configuration: [config.json](https://github.com/poxip/nibo/blob/master/config.json)
 # Available options
