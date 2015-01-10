@@ -5,5 +5,5 @@ Welcome to the Nibo wiki!
 * Plugins API
   * [Events](https://github.com/MrPoxipol/nibo/wiki/Events)
 
-## Creating plugins
+## Getting started
 * [Creating plugins](https://github.com/MrPoxipol/nibo/wiki/Creating-plugins)
