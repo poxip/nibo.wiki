@@ -29,7 +29,7 @@ An example of correct configuration: [config.json](https://github.com/poxip/nibo
 		"userName": "bot",
 		"realName": "Welcome to the Hell!"
 	},
-	"channels": ["#mychannel", "#friendschannel", "#abuse"],
+	"channels": ["#mychannel", "#friendschannel"],
 	"plugins": ["logger", "weather"]
 }
 ```
